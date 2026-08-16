@@ -1,0 +1,40 @@
+name: Build Windows executable
+
+on:
+  workflow_dispatch:          # run manually from the Actions tab
+  push:
+    tags: ["v*"]              # tagging v1.0.0 also publishes a release
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-dev.txt
+
+      - name: Build executable
+        run: python -m scripts.build --clean
+
+      - name: Upload executable
+        uses: actions/upload-artifact@v4
+        with:
+          name: DeveloperHealthGuardian-exe
+          path: dist/DeveloperHealthGuardian.exe
+          if-no-files-found: error
+
+      - name: Attach to release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/DeveloperHealthGuardian.exe

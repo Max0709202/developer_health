@@ -1,2 +1,52 @@
 2026-08-16 12:28:31,661 | INFO    | dhg                          | Developer Health Guardian 1.0.0 starting (python 3.10.12)
 2026-08-16 12:30:15,112 | INFO    | dhg                          | Developer Health Guardian 1.0.0 starting (python 3.10.12)
+2026-08-16 12:37:42,965 | INFO    | dhg                          | Developer Health Guardian 1.0.0 starting (python 3.10.12)
+2026-08-16 12:37:43,230 | INFO    | dhg.db                       | Database encryption unavailable on this platform
+2026-08-16 12:37:43,254 | INFO    | dhg.repo                     | Created reminder #1 '20-20-20 Rule'
+2026-08-16 12:37:43,254 | INFO    | dhg.repo                     | Created reminder #2 'Stand up and stretch'
+2026-08-16 12:37:43,254 | INFO    | dhg.repo                     | Created reminder #3 'Drink water'
+2026-08-16 12:37:43,254 | INFO    | dhg.repo                     | Created reminder #4 'Posture check'
+2026-08-16 12:37:43,255 | INFO    | dhg.repo                     | Created reminder #5 'Wrist and hand release'
+2026-08-16 12:37:43,255 | INFO    | dhg.repo                     | Created reminder #6 'Move your legs'
+2026-08-16 12:37:43,255 | INFO    | dhg.repo                     | Created reminder #7 'Morning preparation'
+2026-08-16 12:37:43,255 | INFO    | dhg.repo                     | Created reminder #8 'Lunch reminder'
+2026-08-16 12:37:43,255 | INFO    | dhg.repo                     | Created reminder #9 'Post-meal walk'
+2026-08-16 12:37:43,255 | INFO    | dhg.repo                     | Created reminder #10 'Dinner reminder'
+2026-08-16 12:37:43,256 | INFO    | dhg.repo                     | Created reminder #11 'Post-dinner walk'
+2026-08-16 12:37:43,256 | INFO    | dhg.repo                     | Created reminder #12 'Night mode'
+2026-08-16 12:37:43,256 | INFO    | dhg.repo                     | Created reminder #13 'Wind down for sleep'
+2026-08-16 12:37:43,256 | INFO    | dhg.library                  | Seeded 13 built-in reminders
+2026-08-16 12:37:43,615 | INFO    | dhg.app                      | Starting Developer Health Guardian
+2026-08-16 12:37:43,623 | INFO    | dhg.scheduler                | Scheduler started
+2026-08-16 12:37:43,626 | INFO    | dhg.jobs                     | Maintenance jobs installed
+2026-08-16 12:37:43,626 | INFO    | dhg.repo                     | Work session #1 started (startup)
+2026-08-16 12:37:43,626 | INFO    | dhg.session                  | Work session started via startup
+2026-08-16 12:37:43,627 | INFO    | dhg.session                  | Work session tracker running (poll=5s, idle=300s)
+2026-08-16 12:37:43,629 | INFO    | dhg.jobs                     | Scheduled 11 reminder job(s)
+2026-08-16 12:37:43,629 | INFO    | dhg.win                      | Session monitor unavailable (needs Windows + pywin32)
+2026-08-16 12:37:43,629 | INFO    | dhg.app                      | Falling back to input-activity detection only
+2026-08-16 12:37:43,639 | INFO    | dhg.jobs                     | Scheduled 11 reminder job(s)
+2026-08-16 12:38:16,344 | INFO    | dhg.repo                     | Saved health check #1 (medication=yes)
+2026-08-16 12:38:30,922 | INFO    | dhg.settings                 | Setting default_interval_minutes = 49
+2026-08-16 12:38:30,926 | INFO    | dhg.jobs                     | Scheduled 11 reminder job(s)
+2026-08-16 12:38:30,939 | INFO    | dhg.settings                 | Setting default_interval_minutes = 48
+2026-08-16 12:38:30,942 | INFO    | dhg.jobs                     | Scheduled 11 reminder job(s)
+2026-08-16 12:38:30,972 | INFO    | dhg.settings                 | Setting default_interval_minutes = 47
+2026-08-16 12:38:30,975 | INFO    | dhg.jobs                     | Scheduled 11 reminder job(s)
+2026-08-16 12:38:31,306 | INFO    | dhg.settings                 | Setting snooze_minutes = 9
+2026-08-16 12:38:31,323 | INFO    | dhg.settings                 | Setting snooze_minutes = 8
+2026-08-16 12:38:31,623 | INFO    | dhg.settings                 | Setting snooze_minutes = 7
+2026-08-16 12:38:31,639 | INFO    | dhg.settings                 | Setting snooze_minutes = 6
+2026-08-16 12:38:31,673 | INFO    | dhg.settings                 | Setting snooze_minutes = 5
+2026-08-16 12:38:34,976 | INFO    | dhg.settings                 | Setting health_check_cooldown_minutes = 179
+2026-08-16 12:38:34,993 | INFO    | dhg.settings                 | Setting health_check_cooldown_minutes = 178
+2026-08-16 12:38:35,243 | INFO    | dhg.settings                 | Setting health_check_cooldown_minutes = 177
+2026-08-16 12:38:35,260 | INFO    | dhg.settings                 | Setting health_check_cooldown_minutes = 176
+2026-08-16 12:38:35,277 | INFO    | dhg.settings                 | Setting health_check_cooldown_minutes = 175
+2026-08-16 12:38:35,293 | INFO    | dhg.settings                 | Setting health_check_cooldown_minutes = 174
+2026-08-16 12:45:46,244 | INFO    | dhg.settings                 | Setting idle_threshold_minutes = 4
+2026-08-16 12:45:46,261 | INFO    | dhg.settings                 | Setting idle_threshold_minutes = 3
+2026-08-16 12:45:49,719 | INFO    | dhg.app                      | Shutting down
+2026-08-16 12:45:49,719 | INFO    | dhg.repo                     | Work session #1 ended
+2026-08-16 12:45:49,719 | INFO    | dhg.session                  | Work session ended (idle)
+2026-08-16 12:45:49,720 | INFO    | dhg.scheduler                | Scheduler stopped
