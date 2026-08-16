@@ -1,0 +1,27 @@
+# Developer Health Guardian - runtime dependencies
+# Python 3.12 or newer.
+#
+#   pip install -r requirements.txt
+
+# --- User interface ---------------------------------------------------------
+PySide6>=6.6,<7
+
+# --- Scheduling -------------------------------------------------------------
+# APScheduler 4.x is a different API; the 3.x line is what this app targets.
+APScheduler>=3.10,<4
+
+# --- System monitoring ------------------------------------------------------
+psutil>=5.9
+pyautogui>=0.9.54          # cross-platform activity fallback; Windows uses GetLastInputInfo
+
+# --- Images / icons ---------------------------------------------------------
+Pillow>=10.0               # optional but recommended: higher quality icon resampling
+
+# --- Windows integration ----------------------------------------------------
+pywin32>=306; sys_platform == "win32"           # session notifications, mutex
+windows-toasts>=1.1.0; sys_platform == "win32"  # native Windows 10/11 toasts
+
+# --- Optional: at-rest database encryption ----------------------------------
+# SQLCipher is not installed by default because it ships a compiled extension.
+# Install it to encrypt health.db; the app detects it automatically at startup.
+# sqlcipher3-binary>=0.5.0

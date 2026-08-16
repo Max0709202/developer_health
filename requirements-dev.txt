@@ -1,0 +1,4 @@
+# Developer Health Guardian - development and packaging dependencies
+-r requirements.txt
+
+pyinstaller>=6.3
